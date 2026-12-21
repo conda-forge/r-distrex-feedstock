@@ -3,7 +3,7 @@
 
 package:
   name: r-distrex
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e4f0f245ebbe19f5c98cc7a562d1facad455ccd7c4f260281c36cc800b67a061
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
